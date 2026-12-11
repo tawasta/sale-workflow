@@ -40,6 +40,7 @@ addon | version | maintainers | summary
 [sale_order_duplicate_customer_reference](sale_order_duplicate_customer_reference/) | 17.0.1.0.0 |  | When duplicating also copy customer reference
 [sale_order_edit_order_name_in_quotation](sale_order_edit_order_name_in_quotation/) | 17.0.2.0.0 |  | Enable to edit Sale Order name in Quotation state
 [sale_order_edit_order_name_in_quotation_limit_name](sale_order_edit_order_name_in_quotation_limit_name/) | 17.0.1.0.0 |  | Puts the limit to sale order names to 13 characters
+[sale_order_email_wizard_default_to_confirmation_template](sale_order_email_wizard_default_to_confirmation_template/) | 17.0.1.0.0 |  | Sale Order Email Wizard suggests the confirmation template also for quotations
 [sale_order_enable_delivery_address_as_company](sale_order_enable_delivery_address_as_company/) | 17.0.1.2.0 |  | Enable to automatically set Delivery address even if it is a company
 [sale_order_force_delivery_address_as_customer](sale_order_force_delivery_address_as_customer/) | 17.0.1.0.0 |  | Force to always use Customer as the Delivery Address on Sale Orders
 [sale_order_force_note_line_to_be_invoiced](sale_order_force_note_line_to_be_invoiced/) | 17.0.1.0.0 |  | Move SO line notes to invoice
@@ -52,7 +53,7 @@ addon | version | maintainers | summary
 [sale_order_line_copy](sale_order_line_copy/) | 17.0.1.0.0 |  | Duplicate single order lines or sections on sale order
 [sale_order_line_copy_purchase_price](sale_order_line_copy_purchase_price/) | 17.0.1.0.0 |  | Enable to copy Cost-field (purchase_price) when copying a SO line
 [sale_order_line_decription_to_stock_move](sale_order_line_decription_to_stock_move/) | 17.0.1.0.0 |  | Description -field info of SO line is moved to stock.move Description
-[sale_order_line_delivery_date_split_picking](sale_order_line_delivery_date_split_picking/) | 17.0.1.0.0 |  | Add picking date to SO lines and split lines to pickings
+[sale_order_line_delivery_date_split_picking](sale_order_line_delivery_date_split_picking/) | 17.0.1.1.0 |  | Add picking date to SO lines and split lines to pickings
 [sale_order_line_delivery_time](sale_order_line_delivery_time/) | 17.0.1.0.0 |  | Sale Order Line Delivery Time
 [sale_order_line_forecasted_available](sale_order_line_forecasted_available/) | 17.0.1.0.0 |  | Add virtual_available field to sale order line
 [sale_order_line_limit](sale_order_line_limit/) | 17.0.1.0.0 |  | Increase number of SO lines shown before needing to use pager
@@ -65,6 +66,7 @@ addon | version | maintainers | summary
 [sale_order_margin_manual_cost](sale_order_margin_manual_cost/) | 17.0.1.0.0 |  | Disable automated cost update from SO lines
 [sale_order_mass_confirm](sale_order_mass_confirm/) | 17.0.1.0.0 |  | Enables confirming multiple sales at once
 [sale_order_mass_force_invoiced](sale_order_mass_force_invoiced/) | 17.0.1.0.0 |  | Select multiple sale orders and force them as invoiced
+[sale_order_membership_attachment](sale_order_membership_attachment/) | 17.0.1.0.0 |  | Enables sending product attachments with order confirmation email wizard
 [sale_order_onchange_commitment_date_is_expected_date](sale_order_onchange_commitment_date_is_expected_date/) | 17.0.1.0.0 |  | Commitment date is the same as Expected when changing Expected date
 [sale_order_partner_delivery_method](sale_order_partner_delivery_method/) | 17.0.1.0.0 |  | Delivery method is assigned based on partner's delivery method
 [sale_order_partner_tag_to_crm_tag](sale_order_partner_tag_to_crm_tag/) | 17.0.1.0.0 |  | Tag from partner category to sale order CRM tag

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template
+        id="report_saleorder_document_hide_salesperson"
+        inherit_id="sale.report_saleorder_document"
+    >
+        <xpath expr="//th[@name='th_quantity']" position="before">
+            <t
+                t-set="line_has_date"
+                t-value="any([line.commitment_date for line in lines_to_report])"
+            />
+            <th
+                name="th_date_commitment"
+                class="text-center"
+                t-if="line_has_date"
+            ><strong>Delivery<br />date</strong></th>
+        </xpath>
+
+        <xpath expr="//td[@name='td_quantity']" position="before">
+            <td name="line_delivery_date" class="text-center" t-if="line_has_date">
+                <span t-field="line.commitment_date" />
+            </td>
+        </xpath>
+    </template>
+</odoo>
