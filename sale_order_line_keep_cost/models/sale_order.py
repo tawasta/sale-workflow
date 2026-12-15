@@ -33,9 +33,7 @@ class SaleOrder(models.Model):
         # Odoo marks the dependencies of the customer after the lines are
         # written, so the new lines, which got their cost when created, are
         # marked too.
-        self.env.remove_to_compute(
-            purchase_price_field, self.order_line - lines_before
-        )
+        self.env.remove_to_compute(purchase_price_field, self.order_line - lines_before)
         return result
 
     @api.model
