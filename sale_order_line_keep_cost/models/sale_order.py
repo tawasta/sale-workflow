@@ -36,6 +36,17 @@ class SaleOrder(models.Model):
         self.env.remove_to_compute(purchase_price_field, self.order_line - lines_before)
         return result
 
+    def action_confirm(self):
+        # Confirming creates the stock moves, and through them Odoo recomputes
+        # the cost of the lines. The lines keep the cost of the quotation. The
+        # pending computations, such as the state of the delivery, are flushed
+        # inside the protection, because they would recompute the cost later.
+        lines = self.order_line
+        with self.env.protecting([lines._fields["purchase_price"]], lines):
+            result = super().action_confirm()
+            self.env.flush_all()
+        return result
+
     @api.model
     def _get_lines_to_recompute_purchase_price(self, line_commands):
         # A line that gets a new product or unit without a cost in the same
