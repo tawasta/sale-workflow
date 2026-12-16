@@ -20,8 +20,9 @@
 
 {
     "name": "Sale Order Line: Keep Cost on Customer Change",
-    "summary": "Keep the cost of sale order lines when the customer changes",
-    "version": "19.0.1.0.0",
+    "summary": "Keep the cost of sale order lines when the customer changes, "
+    "the quotation is confirmed or the quantity of a confirmed order changes",
+    "version": "19.0.1.1.0",
     "category": "Sales",
     "website": "https://github.com/tawasta/sale-workflow",
     "author": "Futural",
