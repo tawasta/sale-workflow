@@ -21,7 +21,7 @@
 {
     "name": "Sale Order mailing – Send e-mail to customer contact",
     "summary": "Try to send e-mail to customer contact in sale order thread",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Mail",
     "website": "https://github.com/tawasta/sale-workflow",
     "author": "Futural",
