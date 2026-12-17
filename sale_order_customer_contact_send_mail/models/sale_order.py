@@ -16,6 +16,11 @@ class SaleOrder(models.Model):
                 if sale.customer_contact_id.id not in partner_ids:
                     partner_ids.remove(sale.partner_id.id)
                     partner_ids.append(sale.customer_contact_id.id)
+                elif (
+                    sale.customer_contact_id.id in partner_ids
+                    and sale.partner_id.id in partner_ids
+                ):
+                    partner_ids.remove(sale.partner_id.id)
 
                 kwargs["partner_ids"] = partner_ids
 
