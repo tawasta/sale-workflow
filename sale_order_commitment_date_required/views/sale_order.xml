@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="view_order_form_inherit_sale_stock" model="ir.ui.view">
+    <field name="name">sale.order.form.required.delivery.date</field>
+    <field name="model">sale.order</field>
+    <field name="inherit_id" ref="sale_stock.view_order_form_inherit_sale_stock" />
+    <field name="arch" type="xml">
+      <field name="commitment_date" position="attributes">
+        <attribute name="required">state in ['draft', 'sent']</attribute>
+      </field>
+    </field>
+  </record>
+</odoo>
